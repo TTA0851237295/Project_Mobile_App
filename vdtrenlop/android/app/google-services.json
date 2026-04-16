@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "39160276764",
+    "project_id": "testfirebase-112e2",
+    "storage_bucket": "testfirebase-112e2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:39160276764:android:d1e63e6506806785977cd9",
+        "android_client_info": {
+          "package_name": "com.example.vdtrenlop"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC-FnFnM5Z-FbBkcg3YXdd16XifjOoFsAA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
